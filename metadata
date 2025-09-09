@@ -1,0 +1,12 @@
+ota-property-files=payload_metadata.bin:5683:4427718,payload.bin:5683:1016356746,payload_properties.txt:1016362487:157,apex_info.pb:3254:1493,care_map.pb:4794:842,metadata:69:821,metadata.pb:958:2248                        
+ota-required-cache=0
+ota-streaming-property-files=payload.bin:5683:1016356746,payload_properties.txt:1016362487:157,apex_info.pb:3254:1493,care_map.pb:4794:842,metadata:69:821,metadata.pb:958:2248                          
+ota-type=AB
+post-build=Redmi/emerald/emerald:15/AP3A.240905.015.A2/OS2.0.5.0.VNFMIXM:user/release-keys
+post-build-incremental=OS2.0.5.0.VNFMIXM
+post-sdk-level=35
+post-security-patch-level=2025-04-01
+post-timestamp=1744613891
+pre-build=Redmi/emerald/emerald:15/AP3A.240905.015.A2/OS2.0.4.0.VNFMIXM:user/release-keys
+pre-build-incremental=OS2.0.4.0.VNFMIXM
+pre-device=emerald
